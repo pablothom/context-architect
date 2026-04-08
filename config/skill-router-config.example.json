@@ -1,0 +1,28 @@
+{
+  "modules": {
+    "foundation": {
+      "always_active": true,
+      "skills": ["inbox", "log", "daily", "startup", "shutdown"]
+    },
+    "research": {
+      "skills": ["research", "study-topic", "read-book"],
+      "keywords": ["research", "study", "book", "learn", "read", "library"],
+      "days": []
+    },
+    "content": {
+      "skills": ["content", "content-spy"],
+      "keywords": ["content", "write", "script", "video", "article"],
+      "days": [3, 4]
+    },
+    "health": {
+      "skills": ["workout-plan", "meal-plan", "health-review"],
+      "keywords": ["workout", "health", "meal", "exercise", "nutrition"],
+      "days": [1, 2]
+    }
+  },
+  "signals": {
+    "daily_note_scan_lines": 30,
+    "ede_scan_lines": 10,
+    "session_history_count": 5
+  }
+}
